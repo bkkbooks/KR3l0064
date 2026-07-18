@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3l0064_000-WYG.yaml, hash: 'sha256:a5ab99b1a895c5003cd3a73b367db4f0d2dc78c91d52e804368e1c0a6799b4b0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0064_000-WYG.markers.yaml, hash: 'sha256:fccc22027c29c9084534cab1a12649eb0409eba398ecca3aa7d4a90b1e9b10f8'}
+  - {seq: 0, role: markers, filename: assets/KR3l0064_000-WYG.markers.yaml, hash: 'sha256:4e2d17225f46fd9f1897edd77f36d6587ce2cfc13e286aea1115f6baecd5021b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 投轄録
   type: section
   level: 1
-hash: sha256:3d0976799c6ae8df769c49b0f360ca750c4ff359717de7d0a92aca18d1d87db5
+hash: sha256:4cc36bdb9a9223785ad8f7bb974c4f055e20f43255b8bce680b2c90d5805203e
